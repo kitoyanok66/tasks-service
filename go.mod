@@ -21,7 +21,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
-	github.com/kitoyanok66/pantelapet-prot v1.0.2 // indirect
+	github.com/kitoyanok66/pantelapet-prot v1.0.3 // indirect
 	golang.org/x/text v0.25.0 // indirect
 	google.golang.org/grpc v1.74.2
 	gorm.io/driver/postgres v1.6.0
